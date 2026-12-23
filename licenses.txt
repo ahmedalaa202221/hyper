@@ -1,12 +1,15 @@
 Third-party notices
 
+Tesseract OCR, tesseract.js and the Arabic language data (ocr/)
+Apache License 2.0, full text in ocr/LICENSE.txt
+
 Fluent Emoji (product images in img/)
 Copyright (c) Microsoft Corporation.
 
 QR Code Generator for JavaScript
 Copyright (c) 2009 Kazuhiko Arase
 
-Both are used under the MIT License:
+The two items above are used under the MIT License:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -3,9 +3,8 @@ Third-party notices
 Tesseract OCR, tesseract.js and the Arabic language data (ocr/)
 Apache License 2.0, full text in ocr/LICENSE.txt
 
-Amin's voice (voice/)
-Computer-generated speech, produced offline with Supertonic 3 by Supertone Inc.
-The model itself is not distributed here. Model licence: OpenRAIL-M.
+Amin's voice (voice/ and live calls)
+Computer-generated speech, produced with the Google Gemini API.
 
 Fluent Emoji (product images in img/)
 Copyright (c) Microsoft Corporation.
